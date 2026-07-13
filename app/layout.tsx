@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const origin = `${protocol}://${host}`;
   return {
     title: "Harvey Yang | LinkedIn Home",
-    description: "A high-fidelity interactive recreation of Harvey Yang's LinkedIn home feed.",
+    description: "Harvey Yang's interactive professional network feed with original people, companies, stories, and working menus.",
     icons: {
       icon: "/images/harvey-avatar.jpg",
       shortcut: "/images/harvey-avatar.jpg",
@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: "Harvey Yang | Professional Network Feed",
       description: "A high-fidelity interactive professional network home feed.",
       type: "website",
-      images: [{ url: `${origin}/og.png`, width: 1536, height: 1024, alt: "Harvey Yang professional network feed" }],
+      images: [{ url: `${origin}/og.png`, width: 1693, height: 929, alt: "Harvey Yang professional network feed" }],
     },
     twitter: {
       card: "summary_large_image",
