@@ -926,7 +926,7 @@ a {
   font-size: 10px;
 }
 
-.lumaMedia {
+.waffleAtlasMedia {
   position: relative;
   display: grid;
   height: 310px;
@@ -936,7 +936,7 @@ a {
   isolation: isolate;
 }
 
-.lumaMedia .glow {
+.waffleAtlasMedia .glow {
   position: absolute;
   z-index: -1;
   border-radius: 45% 55% 65% 35%;
@@ -945,7 +945,7 @@ a {
   transform: rotate(24deg);
 }
 
-.lumaMedia .one {
+.waffleAtlasMedia .one {
   width: 560px;
   height: 330px;
   right: -170px;
@@ -953,7 +953,7 @@ a {
   background: linear-gradient(125deg, #04d8ff, #51e3c4 45%, #5a3cff 75%, #d86dff);
 }
 
-.lumaMedia .two {
+.waffleAtlasMedia .two {
   width: 420px;
   height: 250px;
   top: -130px;
@@ -961,7 +961,7 @@ a {
   background: linear-gradient(100deg, #17d1f3, #1581ed 55%, #5a38dd);
 }
 
-.lumaMedia .three {
+.waffleAtlasMedia .three {
   width: 170px;
   height: 440px;
   right: 95px;
@@ -971,31 +971,31 @@ a {
   opacity: .55;
 }
 
-.lumaMedia strong {
+.waffleAtlasMedia strong {
   color: white;
   font-size: 31px;
   letter-spacing: -1.5px;
 }
 
-.lumaMedia > span,
-.lumaMedia > small {
+.waffleAtlasMedia > span,
+.waffleAtlasMedia > small {
   position: absolute;
   color: rgba(255, 255, 255, .86);
   letter-spacing: 2px;
 }
 
-.lumaMedia > span {
+.waffleAtlasMedia > span {
   top: 24px;
   font-size: 10px;
 }
 
-.lumaMedia > small {
+.waffleAtlasMedia > small {
   bottom: 30px;
   font-size: 12px;
   letter-spacing: .6px;
 }
 
-.juniperMedia {
+.mossMeteorMedia {
   position: relative;
   height: 540px;
   overflow: hidden;
@@ -1003,53 +1003,53 @@ a {
   text-align: center;
 }
 
-.juniperMedia > img {
+.mossMeteorMedia > img {
   object-fit: cover;
   filter: sepia(.15) saturate(.65);
 }
 
-.juniperShade {
+.mossMeteorShade {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(17,17,25,.05), rgba(8,11,18,.18) 45%, rgba(8,11,18,.88));
 }
 
-.juniperLogo,
-.juniperHeadline,
-.juniperFooter {
+.mossMeteorLogo,
+.mossMeteorHeadline,
+.mossMeteorFooter {
   position: absolute;
   right: 24px;
   left: 24px;
 }
 
-.juniperLogo {
+.mossMeteorLogo {
   top: 18px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
 }
 
-.juniperHeadline {
+.mossMeteorHeadline {
   top: 70px;
   font-size: 24px;
   font-weight: 300;
   line-height: 28px;
 }
 
-.juniperHeadline b {
+.mossMeteorHeadline b {
   font-weight: 700;
 }
 
-.juniperFooter {
+.mossMeteorFooter {
   bottom: 30px;
 }
 
-.juniperFooter b {
+.mossMeteorFooter b {
   display: block;
   font-size: 22px;
 }
 
-.juniperFooter span {
+.mossMeteorFooter span {
   display: block;
   margin-top: 11px;
   font-size: 10px;
@@ -1172,14 +1172,14 @@ a {
   font-weight: 700;
 }
 
-.copperlineMedia {
+.crankleafMedia {
   position: relative;
   height: 560px;
   overflow: hidden;
   background: #fbfaf7;
 }
 
-.copperlineMedia .gear {
+.crankleafMedia .gear {
   position: absolute;
   top: 80px;
   left: -72px;
@@ -1188,7 +1188,7 @@ a {
   color: #030303;
 }
 
-.copperlineLine {
+.crankleafLine {
   position: absolute;
   top: 100px;
   right: 72px;
@@ -1198,12 +1198,12 @@ a {
   line-height: 25px;
 }
 
-.copperlineLine b,
-.copperlineRole b {
+.crankleafLine b,
+.crankleafRole b {
   color: #ed6c42;
 }
 
-.copperlineRole {
+.crankleafRole {
   position: absolute;
   right: 48px;
   bottom: 52px;
@@ -1900,12 +1900,12 @@ a {
   }
   .card { border-right: 0; border-left: 0; border-radius: 0; }
   .feedColumn > * + * { margin-top: 6px; }
-  .lumaMedia { height: 63vw; max-height: 310px; }
-  .juniperMedia { height: 112vw; max-height: 540px; }
+  .waffleAtlasMedia { height: 63vw; max-height: 310px; }
+  .mossMeteorMedia { height: 112vw; max-height: 540px; }
   .handoffMedia { height: auto; min-height: 560px; padding: 44px 22px 30px; }
   .handoffEyebrow { font-size: clamp(27px, 8vw, 38px); }
   .handoffMedia > strong { font-size: clamp(40px, 12vw, 58px); }
-  .copperlineMedia { height: 100vw; max-height: 560px; }
+  .crankleafMedia { height: 100vw; max-height: 560px; }
   .workshopMedia { height: 125vw; max-height: 700px; }
   .messagingDock { right: 10px; width: min(300px, calc(100% - 20px)); }
   .messagePanel { right: 10px; width: min(300px, calc(100% - 20px)); }

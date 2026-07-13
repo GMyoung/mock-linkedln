@@ -88,12 +88,12 @@ function NetworkMenu() {
       <div className="menuSectionLabel">Invitations</div>
       <div className="inviteRow">
         <Avatar src="/images/person-2.jpg" size={44} />
-        <div><b>Leila Monroe</b><span>Design lead at Northstar Works</span></div>
+        <div><b>Leila Monroe</b><span>Design lead at Paper Moon Works</span></div>
         <button className="quietButton" type="button">Ignore</button><button className="outlineButton" type="button">Accept</button>
       </div>
       <div className="inviteRow">
         <Avatar src="/images/person-3.jpg" size={44} />
-        <div><b>Mateo Brooks</b><span>Operations at Cedar &amp; Finch</span></div>
+        <div><b>Mateo Brooks</b><span>Operations at Clover &amp; Compass</span></div>
         <button className="quietButton" type="button">Ignore</button><button className="outlineButton" type="button">Accept</button>
       </div>
     </div>
@@ -110,8 +110,8 @@ function JobsMenu() {
         <a href="#interviews"><MessageSquare size={18} /><span><b>Interview prep</b><small>Practice your next conversation</small></span></a>
       </div>
       <div className="menuSectionLabel">Recommended for you</div>
-      <a className="jobResult" href="#role"><span className="companyMark blue">CF</span><span><b>Frontend Engineer</b><small>Copperline Robotics · Austin, TX</small></span></a>
-      <a className="jobResult" href="#role"><span className="companyMark green">NL</span><span><b>Product Developer</b><small>Northline Studio · Chicago, IL</small></span></a>
+      <a className="jobResult" href="#role"><span className="companyMark blue">CW</span><span><b>Frontend Engineer</b><small>Crankleaf Works · Austin, TX</small></span></a>
+      <a className="jobResult" href="#role"><span className="companyMark green">KS</span><span><b>Product Developer</b><small>Kiteframe Studio · Chicago, IL</small></span></a>
       <button className="menuFooterButton" type="button">Show all jobs <ChevronRight size={15} /></button>
     </div>
   );
@@ -122,7 +122,7 @@ function NotificationsMenu({ unread, onRead }: { unread: number; onRead: () => v
   const notifications = [
     ["/images/person-1.jpg", "Jonah Bell viewed your profile after seeing your post.", "18m"],
     ["/images/person-2.jpg", "Leila Monroe commented: “That customer map is sharp.”", "1h"],
-    ["/images/person-3.jpg", "Copperline Robotics posted a role matching your preferences.", "3h"],
+    ["/images/person-3.jpg", "Crankleaf Works posted a role matching your preferences.", "3h"],
   ];
   return (
     <div className="navPopover notificationsPopover" id="notifications-menu" role="dialog" aria-label="Notifications menu">
@@ -228,7 +228,7 @@ function LeftSidebar() {
         <div className="profileCopy">
           <h1>Harvey Yang <span className="verified">✓</span></h1>
           <p>Computer science graduate student exploring product engineering and finance</p>
-          <span className="location">Rose-Hulman Institute of Technology</span>
+          <span className="location">Lakebridge Polytechnic</span>
         </div>
       </section>
       <section className="card premiumPrompt" id="premium"><p>Get exclusive tools, connections with leaders, and more</p><a href="#premium"><span className="goldSquare" /> Try Premium for $0</a></section>
@@ -282,22 +282,22 @@ function Post({ author, avatar, subtitle, time, text, likes, comments, reposts =
   );
 }
 
-function LumaForgeMedia() {
+function WaffleAtlasMedia() {
   return (
-    <div className="lumaMedia" role="img" aria-label="LumaForge colorful product studio graphic">
+    <div className="waffleAtlasMedia" role="img" aria-label="Waffle Atlas colorful product studio graphic">
       <div className="glow one" /><div className="glow two" /><div className="glow three" />
-      <span>PRODUCT STUDIO · CHICAGO</span><strong>LUMAFORGE</strong><small>Ideas, built in public.</small>
+      <span>PRODUCT STUDIO · CHICAGO</span><strong>WAFFLE ATLAS</strong><small>Ideas, built in public.</small>
     </div>
   );
 }
 
-function JuniperMedia() {
+function MossMeteorMedia() {
   return (
-    <div className="juniperMedia">
+    <div className="mossMeteorMedia">
       <Image src="/images/hands.jpg" alt="Friends making plans together" fill sizes="555px" />
-      <div className="juniperShade" /><div className="juniperLogo">JUNIPER HOUSE</div>
-      <div className="juniperHeadline">MAKE ROOM FOR<br /><b>BETTER WEEKENDS.</b></div>
-      <div className="juniperFooter"><b>$180 WELLBEING CREDIT</b><span>One membership for classes, getaways, and slow Sundays.</span></div>
+      <div className="mossMeteorShade" /><div className="mossMeteorLogo">MOSS &amp; METEOR</div>
+      <div className="mossMeteorHeadline">MAKE ROOM FOR<br /><b>BETTER WEEKENDS.</b></div>
+      <div className="mossMeteorFooter"><b>$180 WELLBEING CREDIT</b><span>One membership for classes, getaways, and slow Sundays.</span></div>
     </div>
   );
 }
@@ -313,12 +313,12 @@ function HandoffMedia() {
   );
 }
 
-function CopperlineMedia() {
+function CrankleafMedia() {
   return (
-    <div className="copperlineMedia">
+    <div className="crankleafMedia">
       <Settings className="gear" size={210} strokeWidth={3.5} />
-      <div className="copperlineLine">Build machines<br />people trust.<br /><b>Join Copperline.</b></div>
-      <div className="copperlineRole">Automation Engineer<br /><b>$145K/year</b><br />Austin, TX<br />◆ Copperline Robotics</div>
+      <div className="crankleafLine">Build machines<br />people trust.<br /><b>Join Crankleaf.</b></div>
+      <div className="crankleafRole">Automation Engineer<br /><b>$145K/year</b><br />Austin, TX<br />◆ Crankleaf Works</div>
     </div>
   );
 }
@@ -343,8 +343,8 @@ function RightSidebar() {
     <aside className="rightRail">
       <section className="card newsCard"><div className="railTitle"><h2>Network News</h2><CircleHelp size={16} fill="currentColor" /></div><h3>Top stories</h3>{news.map(([title, meta]) => <a href="#news" key={title}><b>{title}</b><span>{meta}</span></a>)}<button type="button">Show all news <ChevronRight size={14} /></button></section>
       <section className="card puzzleCard"><div className="railTitle"><h2>Today&apos;s puzzles</h2></div><a href="#puzzle"><i className="puzzleIcon zip">W</i><span><b>Wordway <small>#438</small></b><em>Connect the trail</em></span><ChevronRight size={16} /></a><a href="#puzzle"><i className="puzzleIcon tango">T</i><span><b>Tandem <small>#399</small></b><em>Balance every pair</em></span><ChevronRight size={16} /></a><a href="#puzzle"><i className="puzzleIcon queens">Q</i><span><b>Crowns <small>#553</small></b><em>Rule each region</em></span><ChevronRight size={16} /></a><a href="#puzzle"><i className="puzzleIcon mini">M</i><span><b>Mini Grid <small>#336</small></b><em>Find the hidden digits</em></span><ChevronRight size={16} /></a><button type="button">Show more <ChevronDown size={14} /></button></section>
-      <section className="card promotedCard"><div className="promotedTop"><span>Promoted</span><MoreHorizontal size={17} /></div><div className="promotedLogo">CEDAR<br />COMMONS</div><h3>Cedar Commons Grants</h3><p>Small ideas can change a block. Applications for neighborhood projects are now open.</p><small>Follow our local impact work</small><button type="button">Follow</button></section>
-      <footer className="footerLinks"><a href="#about">About</a><a href="#accessibility">Accessibility</a><a href="#help">Help Center</a><a href="#privacy">Privacy &amp; Terms</a><a href="#ad">Ad Choices</a><a href="#advertising">Advertising</a><a href="#business">Business Services</a><a href="#app">Get the app</a><a href="#more">More</a><p><span className="miniBrand">Network</span><b>in</b> Networkly Corporation © 2026</p></footer>
+      <section className="card promotedCard"><div className="promotedTop"><span>Promoted</span><MoreHorizontal size={17} /></div><div className="promotedLogo">SUNBEAM<br />PANTRY</div><h3>Sunbeam Pantry Grants</h3><p>Small ideas can change a block. Applications for neighborhood projects are now open.</p><small>Follow our local impact work</small><button type="button">Follow</button></section>
+      <footer className="footerLinks"><a href="#about">About</a><a href="#accessibility">Accessibility</a><a href="#help">Help Center</a><a href="#privacy">Privacy &amp; Terms</a><a href="#ad">Ad Choices</a><a href="#advertising">Advertising</a><a href="#business">Business Services</a><a href="#app">Get the app</a><a href="#more">More</a><p><span className="miniBrand">Network</span><b>in</b> Fictional Harbor Network © 2026</p></footer>
     </aside>
   );
 }
@@ -392,13 +392,13 @@ export default function HomePage() {
           <Composer onOpen={() => setModalOpen(true)} />
           <SortBar />
           {publishedPost && <Post author="Harvey Yang" avatar={AVATAR} subtitle="Computer science graduate student" time="now" text={publishedPost} likes={0} comments={0} followable={false} relationship="You" tags={["#learning", "#projects"]} />}
-          <Post suggested author="Maya Chen" avatar="/images/person-3.jpg" subtitle="Product engineer at LumaForge Studio" time="2h" text="I joined LumaForge this week to help small teams turn ambitious prototypes into products people can actually use. The best part so far: every project begins with a customer story, not a feature list." likes={344} comments={24} reposts={7} tags={["#product", "#engineering", "#newrole"]}><LumaForgeMedia /></Post>
-          <Post author="Juniper House" avatar="/images/person-1.jpg" subtitle="Memberships for time well spent" time="Promoted" text="Trade another crowded weekend for something you'll remember. Juniper House members now get a $180 annual wellbeing credit." likes={293} comments={19} reposts={8} followable={false} relationship="Sponsored" tags={["#wellbeing", "#weekends"]}><JuniperMedia /><div className="adCaption"><div><b>$180 Wellbeing Credit</b><span>juniperhouse.example</span></div><button type="button">Learn more</button></div></Post>
-          <Post suggested author="Derek Alvarez" avatar="/images/person-2.jpg" subtitle="Founder at Trailmark Advisory" time="4h" text="I mapped the hidden cost of founder-held knowledge across 31 growing service businesses. The biggest gap wasn't strategy; it was the everyday handoff between the person who knows and the team expected to deliver." likes={87} comments={13} reposts={6} tags={["#operations", "#leadership", "#growth"]}><HandoffMedia /></Post>
-          <Post author="Priya Nair" avatar="/images/person-3.jpg" subtitle="Research lead at Fieldnote Labs" time="6h" text="Customer reviews aren't just social proof. Group them by the job a buyer was trying to finish, and they become a remarkably honest product roadmap." likes={49} comments={8} followable={false} relationship="1st" tags={["#research", "#customers", "#strategy"]} />
-          <Post author="Copperline Robotics" avatar="/images/person-1.jpg" subtitle="Designing dependable workshop automation" time="Promoted" text="We're hiring an Automation Engineer to build practical machines for real production floors. Thoughtful systems thinking matters more than flashy demos." likes={586} comments={65} reposts={9} followable={false} relationship="Sponsored" tags={["#hiring", "#robotics", "#austin"]}><CopperlineMedia /></Post>
+          <Post suggested author="Maya Chen" avatar="/images/person-3.jpg" subtitle="Product engineer at Waffle Atlas Studio" time="2h" text="I joined Waffle Atlas this week to help small teams turn ambitious prototypes into products people can actually use. The best part so far: every project begins with a customer story, not a feature list." likes={344} comments={24} reposts={7} tags={["#product", "#engineering", "#newrole"]}><WaffleAtlasMedia /></Post>
+          <Post author="Moss &amp; Meteor Club" avatar="/images/person-1.jpg" subtitle="Memberships for time well spent" time="Promoted" text="Trade another crowded weekend for something you'll remember. Moss &amp; Meteor members now get a $180 annual wellbeing credit." likes={293} comments={19} reposts={8} followable={false} relationship="Sponsored" tags={["#wellbeing", "#weekends"]}><MossMeteorMedia /><div className="adCaption"><div><b>$180 Wellbeing Credit</b><span>mossmeteor.example</span></div><button type="button">Learn more</button></div></Post>
+          <Post suggested author="Derek Alvarez" avatar="/images/person-2.jpg" subtitle="Founder at Pocket Harbor Advisory" time="4h" text="I mapped the hidden cost of founder-held knowledge across 31 growing service businesses. The biggest gap wasn't strategy; it was the everyday handoff between the person who knows and the team expected to deliver." likes={87} comments={13} reposts={6} tags={["#operations", "#leadership", "#growth"]}><HandoffMedia /></Post>
+          <Post author="Priya Nair" avatar="/images/person-3.jpg" subtitle="Research lead at Pebble Index Lab" time="6h" text="Customer reviews aren't just social proof. Group them by the job a buyer was trying to finish, and they become a remarkably honest product roadmap." likes={49} comments={8} followable={false} relationship="1st" tags={["#research", "#customers", "#strategy"]} />
+          <Post author="Crankleaf Works" avatar="/images/person-1.jpg" subtitle="Designing dependable workshop automation" time="Promoted" text="We're hiring an Automation Engineer to build practical machines for real production floors. Thoughtful systems thinking matters more than flashy demos." likes={586} comments={65} reposts={9} followable={false} relationship="Sponsored" tags={["#hiring", "#robotics", "#austin"]}><CrankleafMedia /></Post>
           <PremiumBanner />
-          <Post suggested author="Morrow Media Lab" avatar="/images/person-2.jpg" subtitle="Olivia Hart follows this page" time="2d" text="We reviewed 620,000 product sessions to understand where buyers pause, compare, and leave. The most useful signal wasn't the exit page; it was the page immediately before it." likes={71} comments={12} reposts={4} tags={["#analytics", "#content", "#buyers"]}><div className="articlePreview"><div className="miniChart"><i /><i /><i /><i /></div><div><b>Where Buyers Pause: 620K Product Sessions Reviewed</b><span>morrowmedialab.example</span></div></div></Post>
+          <Post suggested author="Paper Kettle Journal" avatar="/images/person-2.jpg" subtitle="Olivia Hart follows this page" time="2d" text="We reviewed 620,000 product sessions to understand where buyers pause, compare, and leave. The most useful signal wasn't the exit page; it was the page immediately before it." likes={71} comments={12} reposts={4} tags={["#analytics", "#content", "#buyers"]}><div className="articlePreview"><div className="miniChart"><i /><i /><i /><i /></div><div><b>Where Buyers Pause: 620K Product Sessions Reviewed</b><span>paperkettle.example</span></div></div></Post>
           <Post suggested author="Elena Park" avatar="/images/person-1.jpg" subtitle="Building durable neighborhood businesses" time="5h" text="Rina turned a quiet wash-and-fold shop into a neighborhood habit by making one promise: every bag ready by 6. No app, no gimmick—just a clear standard her team can keep." likes={329} comments={140} reposts={7} tags={["#smallbusiness", "#operations", "#mainstreet"]}><WorkshopMedia /><div className="commentPreview"><Avatar src="/images/person-2.jpg" size={34} /><p><b>Jonah Bell</b> · Following<br /><span>Simple promises are often the strongest operating systems. This is a great field note.</span></p></div></Post>
         </div>
         <RightSidebar />
