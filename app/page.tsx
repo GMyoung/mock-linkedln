@@ -183,7 +183,7 @@ function Header() {
     <>
       <header className="topbar">
         <div className="topbarInner">
-          <a className="brand" href="#top" aria-label="Network home">in</a>
+          <a className="brand" href="#top" aria-label="Harbor Network home"><span>H</span><i aria-hidden="true" /></a>
           <label className="searchBox"><Search size={16} aria-hidden="true" /><input aria-label="Search" placeholder="Search" /></label>
           <nav className="primaryNav" aria-label="Primary navigation">
             <a className="navItem active" href="#top"><Home size={22} fill="currentColor" /><span>Home</span></a>

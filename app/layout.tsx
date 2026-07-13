@@ -8,21 +8,22 @@ export async function generateMetadata(): Promise<Metadata> {
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
   return {
-    title: "Harvey Yang | LinkedIn Home",
-    description: "Harvey Yang's interactive professional network feed with original people, companies, stories, and working menus.",
+    title: "Harvey Yang | Harbor Network",
+    description: "Harvey Yang's interactive Harbor Network feed with original people, companies, stories, and working menus.",
     icons: {
-      icon: "/images/harvey-avatar.jpg",
-      shortcut: "/images/harvey-avatar.jpg",
+      icon: "/harbor-mark.svg",
+      shortcut: "/harbor-mark.svg",
+      apple: "/harbor-mark.svg",
     },
     openGraph: {
-      title: "Harvey Yang | Professional Network Feed",
+      title: "Harvey Yang | Harbor Network Feed",
       description: "A high-fidelity interactive professional network home feed.",
       type: "website",
-      images: [{ url: `${origin}/og.png`, width: 1693, height: 929, alt: "Harvey Yang professional network feed" }],
+      images: [{ url: `${origin}/og.png`, width: 1693, height: 929, alt: "Harvey Yang Harbor Network feed" }],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Harvey Yang | Professional Network Feed",
+      title: "Harvey Yang | Harbor Network Feed",
       description: "A high-fidelity interactive professional network home feed.",
       images: [`${origin}/og.png`],
     },
