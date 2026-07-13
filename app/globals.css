@@ -731,6 +731,12 @@ a {
   object-fit: cover;
 }
 
+.composerTop img {
+  width: 48px;
+  height: 48px;
+  aspect-ratio: 1;
+}
+
 .composerTop button {
   height: 48px;
   flex: 1;
@@ -926,48 +932,43 @@ a {
   height: 310px;
   overflow: hidden;
   place-items: center;
-  background:
-    linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px),
-    linear-gradient(135deg, #115ec5, #2d87e6 56%, #4da0d4);
-  background-size: 38px 38px, 38px 38px, auto;
+  background: #147ce5;
   isolation: isolate;
 }
 
 .lumaMedia .glow {
   position: absolute;
-  z-index: 0;
-  border: 1px solid rgba(255,255,255,.35);
-  border-radius: 16px;
-  box-shadow: 0 15px 35px rgba(10, 47, 105, .28);
+  z-index: -1;
+  border-radius: 45% 55% 65% 35%;
+  filter: blur(5px);
+  opacity: .85;
+  transform: rotate(24deg);
 }
 
 .lumaMedia .one {
-  width: 172px;
-  height: 162px;
-  top: 37px;
-  left: 44px;
-  background: linear-gradient(145deg, #7ee8d1, #54b8da 58%, #346ec5);
-  transform: rotate(-8deg);
+  width: 560px;
+  height: 330px;
+  right: -170px;
+  bottom: -180px;
+  background: linear-gradient(125deg, #04d8ff, #51e3c4 45%, #5a3cff 75%, #d86dff);
 }
 
 .lumaMedia .two {
-  width: 138px;
-  height: 112px;
-  right: 50px;
-  bottom: 39px;
-  background: linear-gradient(145deg, #9fbfff, #5b7de6 62%, #384cae);
-  transform: rotate(10deg);
+  width: 420px;
+  height: 250px;
+  top: -130px;
+  left: -80px;
+  background: linear-gradient(100deg, #17d1f3, #1581ed 55%, #5a38dd);
 }
 
 .lumaMedia .three {
-  display: none;
-}
-
-.lumaMedia > span,
-.lumaMedia > strong,
-.lumaMedia > small {
-  z-index: 1;
+  width: 170px;
+  height: 440px;
+  right: 95px;
+  bottom: -80px;
+  background: linear-gradient(#61d7ff, #ff83d5);
+  filter: blur(18px);
+  opacity: .55;
 }
 
 .lumaMedia strong {
@@ -1631,6 +1632,9 @@ a {
 }
 
 .messagingDock img {
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
 }
